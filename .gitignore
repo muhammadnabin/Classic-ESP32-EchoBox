@@ -1,0 +1,16 @@
+# Arduino / ESP32 build output
+build/
+*.elf
+*.bin
+*.map
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,21 +1,72 @@
-MIT License
+Built by Nabin Attribution Licence
 
-Copyright (c) 2025 Muhammad Nabin
+Copyright © 2025-2026 Muhammad Nabin
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Built by Nabin
+Original author: Muhammad Nabin
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Permission is granted, free of charge, to any person obtaining a copy of
+this project and its associated source code, documentation, images, and
+other files (the "Project"), to use, copy, modify, merge, publish, and
+distribute the Project, including for commercial purposes, subject to all
+of the following conditions:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+1. Required credit
+
+   Every copy, substantial portion, modified version, and distribution of
+   the Project must retain this licence, the copyright notice above, and
+   clear visible credit in the following form:
+
+       Built by Nabin
+       Original author: Muhammad Nabin
+
+   Where reasonably applicable, the credit must appear in the README,
+   documentation, about or credits section, product listing, packaging, or
+   another place where project credits are normally shown. A link to the
+   original repository should be included where practical:
+
+       https://github.com/muhammadnabin/Classic-ESP32-EchoBox
+
+2. No claim of original authorship
+
+   You may use and build on the Project, and you may separately credit your
+   own modifications, but you must not claim that you are the original
+   author or creator of the Project, present the Project or a substantial
+   part of it as your own original work, or remove, hide, or obscure the
+   required credit or notices.
+
+3. No endorsement
+
+   The names "Built by Nabin" and "Muhammad Nabin" may be used only for the
+   required attribution. They must not be used to imply endorsement,
+   sponsorship, approval, or affiliation by Muhammad Nabin without prior
+   written permission.
+
+4. Redistribution
+
+   Any redistribution of the Project or a modified version must include
+   this licence and the required credit. If you distribute a modified
+   version, you must make clear that it has been modified and must not
+   present your changes as the original author's work.
+
+5. Third-party components
+
+   Third-party libraries used by this Project (for example ESP32-A2DP)
+   remain under their own licences. This licence covers only the
+   Project's own code, documentation, and images.
+
+6. Previous MIT-licensed copies
+
+   Earlier versions of this Project were made available under the MIT
+   License. Copies lawfully obtained under that previous MIT License retain
+   the rights granted by it. This custom attribution licence applies to
+   this version and future versions and distributions obtained from this
+   repository.
+
+THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+MUHAMMAD NABIN BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF,
+OR IN CONNECTION WITH THE PROJECT OR THE USE OR OTHER DEALINGS IN THE
+PROJECT.
